@@ -1,0 +1,10 @@
+README.md
+VERSION
+pyproject.toml
+src/example2.egg-info/PKG-INFO
+src/example2.egg-info/SOURCES.txt
+src/example2.egg-info/dependency_links.txt
+src/example2.egg-info/entry_points.txt
+src/example2.egg-info/requires.txt
+src/example2.egg-info/top_level.txt
+src/train/test.py
